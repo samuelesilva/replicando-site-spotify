@@ -316,6 +316,92 @@
             </details>
         </section>
 
+        <!-- Seção Formulário -->
+        <section class="secao-formulario">
+            <form class="conteudo-formulario">
+
+                <h2 class="titulo-formulario">Quer uma opção mais personalizada? Vamos conversar</h2>
+
+                <!-- Eu sou -->
+                <div class="opcao-formulario">
+                    <label for="eusou" class="texto-eusou">Eu sou</label>
+                    <div>
+                        <select id="eusou" name="eusou">
+                            <option value="marca">uma marca/um negócio</option>
+                            <option value="agencia">uma agência</option>
+                            <option value="creator">um(a) creator</option>
+                            <option value="educacional">uma instituição educacional</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- que deseja -->
+                <div class="opcao-formulario">
+                    <label for="eusou" class="texto-eusou">que deseja</label>
+                    <div>
+                        <select id="eusou" name="eusou">
+                            <option value="receita">gerar receita</option>
+                            <option value="awareness">gerar awareness</option>
+                            <option value="trafego">gerar tráfego</option>
+                            <option value="musica">promover música</option>
+                            <option value="">ajuda</option>
+                            <option value="">outro</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Seção Fórmulario Preenche -->
+                <div class="secao-formulario-preenche">
+
+                    <input type="text" id="primeironome" class="campo-preenche" name="primeironome"
+                        placeholder="Primeiro Nome" required>
+                    <input type="text" id="ultimonome" class="campo-preenche" name="ultimonome"
+                        placeholder="Ultimo Nome" required>
+                    <input type="email" id="email" class="campo-preenche campo-verde campo vermelho" name="email"
+                        placeholder="E-mail de contato" required>
+                    <input type="text" id="empresa" class="campo-preenche" name="empresa" placeholder="Empresa"
+                        required>
+                    <input type="text" id="website" class="campo-preenche" name="website" placeholder="Website"
+                        required>
+
+
+                    <select class="preenche-info-pais">
+                        <option value="marca">País</option>
+                        <option value="brazil">Brazil</option>
+                        <option value="canada">Canadá</option>
+                        <option value="eua">Estados unidos</option>
+                        <option value="mexico">méxico</option>
+                        <option value="peru">peru</option>
+                    </select>
+
+                    <!-- Seção Politica -->
+                    <label class="info-politica">
+                        <input class="check-politica" type="checkbox" name="aceito">
+                        <span class="politica-texto">Assina nossa newsletter! Pode cancelar quando quiser. Dá uma olhada
+                            na nossa <a href="https://www.spotify.com/pt-pt/legal/privacy-policy/" target="_blank"
+                                rel="noopener noreferrer" class="politica-link">Política de Privacidade.</a></span>
+                    </label>
+
+                    <!-- Botão Get in Touch -->
+                    <button type="submit" class="botao-get">Get in touch</button>
+
+                    <!-- Follow Us -->
+                    <div class="follow-us">
+                        <div class="info-follow-us">
+                            <img class="follow-img-ig" src="img/instagram.png" alt="instagram">
+                            <a href="https://www.instagram.com/spotifyads/" target="_blank" rel="noopener noreferrer"
+                                class="titulo-follow">Follow Us</a>
+                        </div>
+
+
+                    </div>
+                </div>
+
+            </form>
+
+
+        </section>
+
     </main>
 
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
@@ -357,6 +443,8 @@
             swiperDois.slideTo(numeroDoSlider);
         }
     </script>
+
+    <script src="script.js"></script>
 </body>
 
 </html>

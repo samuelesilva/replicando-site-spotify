@@ -612,6 +612,199 @@ span {
     line-height: 20px;
 }
 
+.secao-formulario {
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    width: 342px;
+    margin: 0 auto;
+    padding: 48px 24px;
+}
+
+.conteudo-formulario {
+    background-color: rgb(34, 34, 34);
+    padding: 24px 16px;
+    border-radius: 10px;
+    max-width: 306px;
+}
+
+.titulo-formulario {
+    font-size: 32px;
+    line-height: 1.05; /* Aproxima as linhas entre si */
+    letter-spacing: -0.03em; /* Leve aproximação entre as letras típica dessa tipografia */
+    margin: 0 0 50px;
+}
+
+.opcao-formulario {
+    margin-bottom: 10px;
+}
+
+.texto-eusou{
+    font-size: 25px;
+    padding-left: 4px;
+}
+
+#eusou {
+    border: none;
+    color: white;
+    background-color: rgb(34, 34, 34);
+    width: 100%;
+    font-size: 27px;
+    font-weight: 700;
+    text-overflow: ellipsis; 
+}
+
+#eusou option {
+    background-color: white;
+    color: black;
+    font-size: 16px;
+}
+
+.secao-formulario-preenche {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+  
+}
+
+
+.campo-preenche {
+    width: 306px;
+    height: 60px;
+    border-radius: 35px;
+    border: 1.5px solid transparent;
+    background-color: rgb(65, 65, 65);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 0 50px 0 25px; /* 50px na direita para o texto não bater no ícone "!" */
+    box-sizing: border-box;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+.campo-preenche:focus {
+    border-color: #1ed760;
+    background-image: none; /* Esconde o ícone "!" enquanto digita */
+}
+
+
+.campo-preenche.tocado:not(:focus):invalid {
+    border-color:red;
+    background-repeat: no-repeat;
+    background-position: right 22px center;
+    background-size: 20px 20px;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Ccircle cx='12' cy='12' r='10' stroke='%23f15e6c' stroke-width='2'/%3E%3Cpath d='M12 7v6' stroke='%23f15e6c' stroke-width='2' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='16.5' r='1.2' fill='%23f15e6c'/%3E%3C/svg%3E");
+}
+
+.preenche-info-pais {
+   appearance: none;
+    -webkit-appearance: none;
+    border: 1.5px solid transparent;
+    background-color: rgb(65, 65, 65);
+    color: white;
+    width: 185px;
+    height: 60px;
+    line-height: 60px; /* Garante que o texto e o alinhamento vertical fiquem bem no meio */
+    border-radius: 35px;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 0 55px 0 25px;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    outline: none;
+    cursor: pointer;
+
+    /* Setinha centralizada na vertical (50%) e mais para dentro na horizontal (right 30px) */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 30px center; /* Aumente "30px" para "35px" ou "40px" para puxar a seta mais para dentro */
+    background-size: 15px 15px;
+}
+
+.info-politica {
+    display: flex;
+    gap: 10px;
+}
+
+.check-politica {
+   appearance: none;
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    flex-shrink: 0;
+    border: 2px solid rgb(127, 127, 127);
+    border-radius: 50px;
+    background-color: transparent;
+    cursor: pointer;
+    position: relative;
+    margin-top: 2px;
+    transition: all 0.2s ease;
+    margin-top: 30px;
+}
+
+.check-politica:checked::before {
+    content: "";
+    position: absolute;
+    left: 6px;
+    top: 2px;
+    width: 5px;
+    height: 10px;
+    border: solid #000000; 
+    border-width: 0 3px 3px 0; 
+    transform: rotate(45deg);
+}
+
+.check-politica:checked {
+    background-color: #1ed760;
+    border-color: #1ed760;
+}
+
+.politica-texto {
+    font-size: 17px;
+}
+
+.politica-link:visited{
+    color: #1ed760;
+}
+
+.botao-get {
+    width: 130px;
+    height: 40px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 800;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.follow-us {
+ border-top: 2px solid rgba(255, 255, 255, 0.182) ;
+ margin-top: 40px;
+}
+
+.info-follow-us {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.follow-img-ig {
+    width: 22px;
+    height: 22px;
+    filter: brightness(0) invert(1); /*Investe cores*/
+}
+
+.titulo-follow,
+.titulo-follow:visited,
+.titulo-follow:active {
+    font-size: 18px;
+    font-weight: 800;
+    text-decoration: none;
+    color: white;
+    cursor: pointer;
+}
+
 /* =========================================
    Responsividade
    ========================================= */

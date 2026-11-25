@@ -979,6 +979,8 @@ span {
 }
 
 @media screen and (min-width: 1024px) {
+
+    /* Seção de Destaque / Principal */
     .secao-destaque {
         padding: 80px 64px;
         flex-direction: row;
@@ -1010,4 +1012,52 @@ span {
         height: 358px;
         width: 358px;
     }
+
+    /* Seção de Números / Apresentação  */
+    .secao-estatisticas {
+        padding: 80px 64px;
+    }
+
+    .secao-estatisticas__cabecalho {
+        display: flex;
+        align-items: flex-start;
+        gap: 40px;
+    }
+
+    .secao-estatisticas__titulo {
+        font-size: 64px;
+        line-height: 69px;
+    }
+
+    .secao-estatisticas__container {
+        width: 50%;
+    }
+
+    .secao-estatisticas__descricao {
+        margin-top: 0;
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .secao-estatisticas__botao {
+        font-size: 15px;
+    }
+
+    /* Seção de Carrossel de Cartões de Estatísticas */
+    .cartao-estatistica__numero {
+        font-size: 64px;
+    }
+
+    .cartao-estatistica__rotulo {
+        font-size: 50px;
+    }
+
+    .cartao-estatistica__descricao {
+        font-size: 20px;
+    }
+    
+    .carrossel-estatisticas {
+        padding: 80px 20px;
+    }
+
 }

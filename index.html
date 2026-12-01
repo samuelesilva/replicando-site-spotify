@@ -126,43 +126,58 @@
         <!-- Seção de Histórias / Formatos de Anúncio -->
         <section class="secao-historias">
             <div class="secao-historias__cabecalho">
-                <span class="secao-historias__etiqueta">Anuncie com a gente</span>
-                <h2 class="secao-historias__titulo">Conte sua história através da visão e do som</h2>
-                <p class="secao-historias__descricao">Cative novos públicos com formatos de anúncios interessantes que
-                    ajudarão
-                    a atingir os objetivos do seu negócio.</p>
-                <button class="secao-historias__botao">Descubra mais</button>
+
+                <div class="historia-titulo">
+                    <span class="secao-historias__etiqueta">Anuncie com a gente</span>
+                    <h2 class="secao-historias__titulo">Conte sua história através da visão e do som</h2>
+                </div>
+
+                <div class="historia-descricao">
+                    <p class="secao-historias__descricao">Atraia novos públicos com formatos de anúncios envolventes.
+                        Com conjuntos de anúncios em vários formatos, o Spotify distribui automaticamente seu orçamento
+                        entre os formatos para aproveitar as oportunidades que mais contribuem para o objetivo da sua
+                        campanha. </p>
+                    <button class="secao-historias__botao">Descubra mais</button>
+                </div>
+
             </div>
 
+            <!-- Botões  -->
             <div class="secao-historias__filtros">
-                <button class="secao-historias__filtro-botao" onclick="navegarParaSlide(0)">Video</button>
+                <button class="secao-historias__filtro-botao botao-branco" onclick="navegarParaSlide(0)">Video</button>
                 <button class="secao-historias__filtro-botao" onclick="navegarParaSlide(1)">Audio</button>
                 <button class="secao-historias__filtro-botao" onclick="navegarParaSlide(2)">Podcast</button>
             </div>
 
-            <div class="swiper-dois">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide cartao-midia">
-                        <img class="cartao-midia__imagem" src="img/slidevideo.webp" alt="">
-                    </div>
-                    <div class="swiper-slide cartao-midia">
-                        <img class="cartao-midia__imagem" src="img/slideaudio.webp" alt="">
-                    </div>
-                    <div class="swiper-slide cartao-midia">
-                        <img class="cartao-midia__imagem" src="img/slidepodcast.webp" alt="">
+            <div class="secao-historias__info">
+                <div class="swiper-dois">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide cartao-midia">
+                            <img class="cartao-midia__imagem" src="img/slidevideo.webp" alt="">
+                        </div>
+                        <div class="swiper-slide cartao-midia">
+                            <img class="cartao-midia__imagem" src="img/slideaudio.webp" alt="">
+                        </div>
+                        <div class="swiper-slide cartao-midia">
+                            <img class="cartao-midia__imagem" src="img/slidepodcast.webp" alt="">
+                        </div>
                     </div>
                 </div>
-            </div>
-        </section>
 
-        <!-- Seção de Anúncios de Vídeo -->
-        <section class="secao-video-promocional">
-            <h2 class="secao-video-promocional__titulo">Anúncios de vídeo</h2>
-            <p class="secao-video-promocional__descricao">O Spotify também faz vídeos! Com o storytelling visual no
-                Spotify, você
-                interage com os usuários quando eles estão olhando para a tela, aproveitando ao máximo os momentos de
-                foco.</p>
-            <button class="secao-video-promocional__botao">Saiba mais</button>
+                <!-- Anúncios de Vídeo -->
+                <div class="secao-video-promocional">
+                    <h2 class="secao-video-promocional__titulo">Anúncios de vídeo</h2>
+                    <p class="secao-video-promocional__descricao">O Spotify também faz vídeos! Com o storytelling visual
+                        no
+                        Spotify, você
+                        interage com os usuários quando eles estão olhando para a tela, aproveitando ao máximo os
+                        momentos
+                        de
+                        foco.</p>
+                    <button class="secao-video-promocional__botao">Saiba mais</button>
+                </div>
+            </div>
+
         </section>
 
         <!-- Seção de Campanhas -->
@@ -508,6 +523,11 @@
 
         function navegarParaSlide(numeroDoSlider) {
             swiperDois.slideTo(numeroDoSlider);
+            const botoesFitros = document.querySelectorAll('.secao-historias__filtro-botao')
+
+            botoesFitros.forEach((botao, index) => {
+                botao.classList.toggle('botao-branco', index === numeroDoSlider)
+            })
         }
     </script>
 

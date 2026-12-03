@@ -257,6 +257,12 @@ span {
     color: white;
 }
 
+.divider {
+    margin: 0 24px;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.286);
+}
+
 /* =========================================
    Seção de Histórias / Formatos
    ========================================= */
@@ -1074,6 +1080,10 @@ span {
         width: 40px;
     }
 
+    .divider {
+        margin: 0 64px;
+    }
+
     /* Botões */
     .secao-historias__filtros {
         background-color: rgb(34, 34, 34);
@@ -1098,7 +1108,7 @@ span {
     }
 
     .secao-historias {
-        padding: 0 64px;
+        padding: 80px 64px;
     }
 
     .historia-titulo {
@@ -1173,6 +1183,72 @@ span {
         width: 132px;
     }
 
+    /* secao campanha */
+    .secao-campanhas {
+        padding: 80px 64px;
+    }
 
+    .secao-campanhas__cabecalho {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 80px;
+    }
+
+    .secao-campanhas__titulo {
+        font-size: 64px;
+        width: 42%;
+    }
+
+    .secao-campanhas__saibamais {
+        width: 42%;
+    }
+
+    .secao-campanhas__descricao {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .secao-campanhas__botao {
+        width: 132px;
+        font-size: 16px;
+    }
+
+    /* cartoes */
+    .secao-campanhas__cartoes {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .cartao-campanha {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .cartao-campanha__imagem {
+        width: 285px;
+        height: 190px;
+        margin: 0;
+    }
+
+    .cartao-campanha__conteudo {
+        padding: 30px 10px;
+        box-sizing: border-box;
+        max-width: 287px;
+    }
+
+    .cartao-campanha__titulo {
+        font-size: 24px;
+    }
+
+    .cartao-campanha__descricao {
+        font-size: 20px;
+        line-height: 32px;
+    }
+
+    .cartao-campanha__botao {
+        width: 32px;
+        height: 32px;
+    }
 
 }

@@ -1250,5 +1250,71 @@ span {
         width: 32px;
         height: 32px;
     }
+    
+    /* Seção spotify AD */
+    .secao-spotify-ad {
+        padding: 0 64px ;
+    }
+    
+    .secao-spotify-ad_info {
+    padding: 80px 64px;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+
+    }
+
+    .secao-spotify-ad_titulo {
+        font-size: 48px;
+    }
+
+    .secao-spotify-ad_paragrafo {
+        font-size: 20px;
+        line-height: 32px;
+    }
+    
+    .secao-spotify-ad_img {
+        width: 342px;
+        height: 242px;
+    }
+
+    .secao-spotify-ad__decricao {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .secao-spotify-ad_botao {
+        width: 132px;
+        font-size: 16px;
+    }
+    
+    /* Seção receba noticias */
+    .secao-receba-noticias {
+        padding: 0 64px;
+    }
+
+    .secao-receba-noticias__info {
+         width: 45%;
+         margin: auto;
+         padding: 80px 0;
+         text-align: center;
+    }
+
+    .receba-noticias_titulo {
+        font-size: 64px;
+         margin: 0;
+    }
+
+    .receba-noticias_paragrafo {
+       font-size: 20px;
+       line-height: 32px;
+      
+    }
+
+    .receba-noticias_botao {
+        width: 116px;
+        font-size: 16px;
+    }
 
 }

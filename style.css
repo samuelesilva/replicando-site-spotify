@@ -660,7 +660,8 @@ span {
     padding-left: 4px;
 }
 
-#eusou {
+#eusou,
+#deseja {
     border: none;
     color: white;
     background-color: rgb(34, 34, 34);
@@ -670,7 +671,8 @@ span {
     text-overflow: ellipsis;
 }
 
-#eusou option {
+#eusou option,
+#deseja option {
     background-color: white;
     color: black;
     font-size: 16px;
@@ -1415,5 +1417,87 @@ span {
     .secao-referencia {
         padding: 0 64px;
     }
+
+    /* conteudo formulario */
+    .secao-formulario {
+        width: auto;
+        padding: 80px 64px;
+    }
+
+    .conteudo-formulario {
+        max-width: none;
+        padding: 80px 64px;
+    }
+
+    .formulario {
+        display: flex;
+        gap: 60px;
+    }
+
+    .titulo-formulario {
+        font-size: 48px;
+        line-height: 52px;
+    }
+
+    .opcao-formulario {
+        width: 360px;
+        margin: 0 0 16px;
+    }
+
+    .texto-eusou {
+        font-size: 40px;
+    }
+
+    .campo-preenche {
+        width: 360px;
+    }
+
+    #eusou,
+    #deseja {
+        font-size: 40px;
+    }
+
+    .margin-formulario {
+        margin-bottom: 60px;
+    }
+
+    .secao-formulario-preenche input {
+        font-size: 18px;
+    }
+
+    .politica-texto {
+        line-height: 32px;
+    }
+
+    .botao-get {
+        width: 142px;
+        font-size: 16px;
+    }
+
+    /* seção rodape */
+    .secao-rodape {
+        padding: 80px 64px;
+    }
+
+    .rodape-links {
+        margin-bottom: 50px;
+    }
+
+    .link-gerais__lista {
+        flex-direction: row;
+    }
+
+    .final-rodape {
+        flex-direction: row;
+    }
+
+    .rodape-links__titulo {
+        font-size: 26px;
+    }
+
+    .rodape-links__link {
+        font-size: 20px;
+    }
+
 
 }

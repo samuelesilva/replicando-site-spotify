@@ -40,7 +40,7 @@ span {
 .secao-cabecalho {
     padding-bottom: 54px;
 }
-  
+
 .cabecalho {
     height: 71px;
     display: flex;
@@ -119,6 +119,7 @@ span {
 .cabecalho--menu-aberto .cabecalho__botao--inscricao {
     display: none;
 }
+
 .navegacao {
     position: fixed;
     top: 71px;
@@ -138,7 +139,7 @@ span {
     visibility: hidden;
     pointer-events: none;
     transform: translateY(-20px);
-    transition: 
+    transition:
         transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
         opacity 0.3s ease,
         visibility 0.35s;
@@ -151,6 +152,7 @@ span {
     pointer-events: auto;
     transform: translateY(0);
 }
+
 .navegacao__tela {
     display: none;
     flex-direction: column;
@@ -167,11 +169,13 @@ span {
         opacity: 0;
         transform: translateY(8px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
     }
 }
+
 .navegacao__lista {
     list-style: none;
     display: flex;
@@ -185,6 +189,7 @@ span {
 .navegacao__lista--submenu {
     gap: 24px;
 }
+
 .navegacao__link {
     color: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
@@ -1688,5 +1693,36 @@ span {
         font-size: 20px;
     }
 
+}
 
+@media screen and (min-width: 1280px) {
+    .secao-destaque {
+        max-width: 1568px;
+        align-items: center;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+
+    .secao-destaque__video {
+        height: auto;
+        width: 42%;
+    }
+
+    .secao-estatisticas {
+        max-width: 1568px;
+        align-items: center;
+        margin: 0 auto;
+        box-sizing: border-box;
+    }
+    .secao-estatisticas__cabecalho {
+        justify-content: space-between;
+    }
+    
+    .secao-estatisticas__container {
+        width: 42%;
+    }
+
+    .secao-estatisticas__descricao {
+        font-size: 20px;
+    }
 }

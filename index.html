@@ -11,12 +11,68 @@
 
 <body>
     <!-- Cabeçalho Principal -->
-    <header class="cabecalho">
-        <img class="cabecalho__logo" src="img/logo-spotify.png" alt="logo-spotify">
-        <div class="cabecalho__acoes">
-            <button class="cabecalho__botao cabecalho__botao--inscricao">Sing Up</button>
-            <button class="cabecalho__botao cabecalho__botao--menu">///</button>
+    <header class="secao-cabecalho">
+        <div class="cabecalho">
+            <img class="cabecalho__logo" src="img/logo-spotify.png" alt="logo-spotify">
+
+            <div class="cabecalho__acoes">
+                <button class="cabecalho__botao cabecalho__botao--inscricao">Sign Up</button>
+
+                <button class="menu-btn" id="menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false">
+                    <span class="menu-btn__linha"></span>
+                    <span class="menu-btn__linha"></span>
+                    <span class="menu-btn__linha"></span>
+                </button>
+            </div>
         </div>
+
+        <nav class="navegacao" id="navegacao">
+            <!-- TELA 1: Menu Principal -->
+            <div class="navegacao__tela navegacao__tela--principal ativa" id="tela-principal">
+                <ul class="navegacao__lista">
+                    <li class="navegacao__item"><a href="#" class="navegacao__link">Introdução aos anúncios no
+                            Spotify</a></li>
+                    <li class="navegacao__item"><a href="#" class="navegacao__link">Formatos de anúncios</a></li>
+                    <li class="navegacao__item"><a href="#" class="navegacao__link">Objetivos</a></li>
+                    <li class="navegacao__item"><a href="#" class="navegacao__link">Notícias e inspiração</a></li>
+                    <li class="navegacao__item">
+                        <button type="button" class="navegacao__link navegacao__link--secundario"
+                            id="btn-abrir-saiba-mais">
+                            Saiba mais
+                            <img class="navegacao__seta" src="img/seta-para-baixo.png" alt="">
+                        </button>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- TELA 2: Submenu "Saiba mais" -->
+            <div class="navegacao__tela navegacao__tela--submenu" id="tela-submenu">
+                <button type="button" class="navegacao__voltar" id="btn-voltar-menu"
+                    aria-label="Voltar ao menu principal">
+                    <img class="navegacao__seta navegacao__seta--cima" src="img/seta-para-baixo.png" alt="">
+                </button>
+
+                <ul class="navegacao__lista navegacao__lista--submenu">
+                    <li class="navegacao__item"><a href="#" class="navegacao__link navegacao__link--sub">Central de
+                            ajuda</a></li>
+                    <li class="navegacao__item"><a href="#" class="navegacao__link navegacao__link--sub">Ad Specs</a>
+                    </li>
+                    <li class="navegacao__item"><a href="#" class="navegacao__link navegacao__link--sub">Práticas
+                            recomendadas e inspirações</a></li>
+                    <li class="navegacao__item"><a href="#" class="navegacao__link navegacao__link--sub">Culture Next
+                            2024</a></li>
+                    <li class="navegacao__item"><a href="#" class="navegacao__link navegacao__link--sub">Spotify
+                            Sessions</a></li>
+                    <li class="navegacao__item"><a href="#" class="navegacao__link navegacao__link--sub">Analytics Help
+                            Center</a></li>
+                </ul>
+            </div>
+
+            <!-- Rodapé compartilhado pelas duas telas -->
+            <div class="navegacao__rodape">
+                <button class="navegacao__botao-inscricao">Sign Up</button>
+            </div>
+        </nav>
     </header>
 
     <main class="conteudo-principal">

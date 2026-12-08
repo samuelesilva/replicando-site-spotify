@@ -37,6 +37,10 @@ span {
 /* =========================================
    Cabeçalho
    ========================================= */
+.secao-cabecalho {
+    padding-bottom: 54px;
+}
+  
 .cabecalho {
     height: 71px;
     display: flex;
@@ -51,14 +55,23 @@ span {
     height: 32px;
 }
 
+.navegacao__logo {
+    height: 32px;
+    margin-bottom: 36px;
+    display: block;
+}
+
 .cabecalho__acoes {
     display: flex;
-    gap: 50px;
+    align-items: center;
+    gap: 14px;
 }
 
 .cabecalho__botao--inscricao {
     height: 40px;
     width: 77px;
+    font-weight: 800;
+    font-size: 14px;
     border: none;
     border-radius: 5rem;
 }
@@ -66,6 +79,182 @@ span {
 .cabecalho__botao--menu {
     height: 24px;
     width: 24px;
+}
+
+/* Botão Sanduíche */
+.menu-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 34px;
+    height: 20px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    z-index: 1001;
+}
+
+.menu-btn__linha {
+    width: 100%;
+    height: 3px;
+    background-color: #ffffff;
+    border-radius: 2px;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Animação do botão para "X" quando ativo */
+.menu-btn--ativo .menu-btn__linha:nth-child(1) {
+    transform: translateY(8.5px) rotate(45deg);
+}
+
+.menu-btn--ativo .menu-btn__linha:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-btn--ativo .menu-btn__linha:nth-child(3) {
+    transform: translateY(-8.5px) rotate(-45deg);
+}
+
+/* Gaveta de navegação Mobile (escondida fora da tela à direita) */
+.cabecalho--menu-aberto .cabecalho__botao--inscricao {
+    display: none;
+}
+.navegacao {
+    position: fixed;
+    top: 71px;
+    left: 0;
+    width: 100vw;
+    height: calc(100dvh - 71px);
+    background-color: #121212;
+    padding: 24px;
+    box-sizing: border-box;
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-20px);
+    transition: 
+        transform 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+        opacity 0.3s ease,
+        visibility 0.35s;
+}
+
+/* Classe adicionada pelo JS para abrir */
+.navegacao--aberta {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+.navegacao__tela {
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    animation: fadeTela 0.35s ease forwards;
+}
+
+.navegacao__tela.ativa {
+    display: flex;
+}
+
+@keyframes fadeTela {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.navegacao__lista {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 36px;
+    margin: 0;
+    padding: 0;
+}
+
+/* Espaçamento um pouco menor na lista do submenu para caberem os 6 itens com folga */
+.navegacao__lista--submenu {
+    gap: 24px;
+}
+.navegacao__link {
+    color: #ffffff;
+    font-family: Arial, Helvetica, sans-serif;
+    text-decoration: none;
+    line-height: 1.15;
+    font-size: 28px;
+    font-weight: 800;
+    display: block;
+}
+
+/* Links do submenu têm o mesmo peso mas tamanho levemente ajustado como no vídeo */
+.navegacao__link--sub {
+    font-size: 24px;
+}
+
+/* Botão "Saiba mais ⌄" */
+.navegacao__link--secundario {
+    background: transparent;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+    font-size: 20px;
+    font-weight: 800;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navegacao__seta {
+    width: 14px;
+    height: auto;
+    display: block;
+    filter: brightness(0) invert(1);
+    transform: translateY(1px);
+}
+
+.navegacao__seta--cima {
+    width: 16px;
+    transform: rotate(180deg);
+}
+
+/* Botão de voltar "⌃" no topo da Tela 2 */
+.navegacao__voltar {
+    background: transparent;
+    border: none;
+    padding: 0 12px 20px 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+/* Empurra o botão lá para o rodapé da tela */
+.navegacao__rodape {
+    margin-top: auto;
+    width: 100%;
+}
+
+/* Estilo completo e fechado com "}" do botão branco arredondado */
+.navegacao__botao-inscricao {
+    width: 100%;
+    height: 48px;
+    background-color: #ffffff;
+    color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    font-weight: 800;
+    border: none;
+    border-radius: 500px;
+    cursor: pointer;
 }
 
 /* =========================================

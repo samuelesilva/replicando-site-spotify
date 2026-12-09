@@ -1696,10 +1696,20 @@ span {
 }
 
 @media screen and (min-width: 1280px) {
-    .secao-destaque {
-        max-width: 1568px;
+
+    .secao-destaque,
+    .secao-estatisticas,
+    .secao-historias,
+    .secao-campanhas,
+    .secao-spotify-ad,
+    .secao-receba-noticias,
+    .secao-anuncie-ja,
+    .secao-referencia,
+    .secao-formulario {
+        max-width: 1680px;
         align-items: center;
         margin: 0 auto;
+        width: 100%;
         box-sizing: border-box;
     }
 
@@ -1708,16 +1718,10 @@ span {
         width: 42%;
     }
 
-    .secao-estatisticas {
-        max-width: 1568px;
-        align-items: center;
-        margin: 0 auto;
-        box-sizing: border-box;
-    }
     .secao-estatisticas__cabecalho {
         justify-content: space-between;
     }
-    
+
     .secao-estatisticas__container {
         width: 42%;
     }
@@ -1725,4 +1729,106 @@ span {
     .secao-estatisticas__descricao {
         font-size: 20px;
     }
+
+    .carrossel-estatisticas {
+        margin: 0 auto;
+        max-width: 1680px;
+    }
+
+    .divider {
+        max-width: 1680px;
+        margin: 0 auto;
+    }
+
+    .cartao-midia__imagem {
+        width: 308px;
+        height: 632px;
+    }
+
+    .secao-campanhas__cartoes {
+        gap: 24px;
+    }
+
+    .cartao-campanha {
+        width: 33%;
+    }
+
+    .cartao-campanha__imagem {
+        height: 327px;
+        width: 100%;
+    }
+
+    .cartao-campanha__conteudo {
+        width: 100%;
+        max-width: unset;
+    }
+
+    .secao-spotify-ad_img {
+        width: 50%;
+        height: auto;
+        max-width: 668px;
+    }
+
+    .secao-spotify-ad_info {
+        gap: 56px;
+    }
+    
+    .receba-noticias_carrossel {
+        height: 1005px; 
+        padding-bottom: 80px;
+    }
+    
+     .noticias-carrossel_card.cor-de-fundo-amarelo {
+        grid-row: 1 / span 6;
+    }
+
+    .noticias-carrossel_card.cor-de-fundo-verde {
+        grid-row: 7 / span 3;
+    }
+
+    .noticias-carrossel_card.cor-de-fundo-rosa {
+        grid-row: 1 / span 3;
+    }
+
+    .noticias-carrossel_card.cor-de-fundo-azul {
+        grid-row: 4 / span 6;
+    }
+
+    .noticias-carrossel_card.cor-de-fundo-roxo {
+        grid-row: 1 / span 6;
+    }
+
+    .noticias-carrossel_card.amarelo-dois {
+        grid-row: 7 / span 3;
+    }
+
+    .carrosel-texto {
+        font-size: 32px;
+    }
+
+    .info-secao-anuncie-ja {
+        justify-content: space-between;
+        padding-block: 20px;
+        box-sizing: border-box;
+
+    }
+
+    .img-anucie-ja {
+        height: auto;
+        width: 50%;
+        max-width: 692px;
+        margin: 0;
+    }
+
+
+    .rodape-links,
+    .link-gerais,
+    .final-rodape {
+        max-width: 1680px;
+        margin: 0 auto;
+        padding: 0 80px;
+        width: 100%;
+        box-sizing: border-box;
+    }
+
 }
